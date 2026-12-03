@@ -10,11 +10,45 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles/style.css">
   <script src="scripts/script.js" defer></script>
+  <script>
+    window.addEventListener("DOMContentLoaded", function () {
+      const canvases = document.querySelectorAll("canvas.brand-mark");
+
+      function drawLogos() {
+        for (const canvas of canvases) {
+          const context = canvas.getContext("2d");
+          if (!context) continue;
+
+          context.clearRect(0, 0, canvas.width, canvas.height);
+          context.fillStyle = "#e73b33";
+          context.beginPath();
+          context.moveTo(469, 203);
+          context.bezierCurveTo(612.667, 347, 756.333, 491, 900, 635);
+          context.bezierCurveTo(755.333, 779.333, 610.667, 923.667, 466, 1068);
+          context.bezierCurveTo(322.667, 924.333, 179.333, 780.667, 36, 637);
+          context.bezierCurveTo(180.333, 492.333, 324.667, 347.667, 469, 203);
+          context.closePath();
+
+          context.moveTo(783, 202);
+          context.bezierCurveTo(927.333, 347, 1071.667, 492, 1216, 637);
+          context.bezierCurveTo(1070.667, 781.333, 925.333, 925.667, 780, 1070);
+          context.bezierCurveTo(752.333, 1042.333, 724.667, 1014.667, 697, 987);
+          context.bezierCurveTo(812.667, 870.333, 928.333, 753.667, 1044, 637);
+          context.bezierCurveTo(928.333, 521, 812.667, 405, 697, 289);
+          context.bezierCurveTo(725.667, 260, 754.333, 231, 783, 202);
+          context.closePath();
+          context.fill();
+        }
+      }
+
+      drawLogos();
+    });
+  </script>
 </head>
 <body>
   <header class="site-header">
     <a class="brand" href="index.html" aria-label="AnyDesk home">
-      <img class="brand-mark" src="images/anydesk_logo.png" alt="" aria-hidden="true" style="object-fit: contain;">
+      <canvas class="brand-mark" width="1254" height="1254" aria-hidden="true" style="object-fit: contain;"></canvas>
       <span>AnyDesk</span>
     </a>
     <nav class="main-nav" aria-label="Main navigation">
@@ -115,7 +149,7 @@
 
   <footer class="site-footer">
     <a class="brand footer-brand" href="index.html" aria-label="AnyDesk home">
-      <img class="brand-mark" src="images/anydesk_logo.png" alt="" aria-hidden="true" style="object-fit: contain;">
+      <canvas class="brand-mark" width="1254" height="1254" aria-hidden="true" style="object-fit: contain;"></canvas>
       <span>AnyDesk</span>
     </a>
     <span>Remote access, made yours.</span>

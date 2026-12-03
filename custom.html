@@ -10,14 +10,50 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles/style.css">
   <script src="scripts/script.js" defer></script>
+  <script>
+    window.addEventListener("DOMContentLoaded", function () {
+      const canvases = document.querySelectorAll("canvas.brand-mark");
+
+      function drawLogos() {
+        for (const canvas of canvases) {
+          const context = canvas.getContext("2d");
+          if (!context) continue;
+
+          context.clearRect(0, 0, canvas.width, canvas.height);
+          context.fillStyle = getComputedStyle(canvas).color;
+          context.beginPath();
+          context.moveTo(208, 91);
+          context.bezierCurveTo(271.333, 154.333, 334.667, 217.667, 398, 281);
+          context.bezierCurveTo(334.667, 344.667, 271.333, 408.333, 208, 472);
+          context.bezierCurveTo(144.333, 408.333, 80.667, 344.667, 17, 281);
+          context.bezierCurveTo(80.667, 217.667, 144.333, 154.333, 208, 91);
+          context.closePath();
+          context.moveTo(350, 91);
+          context.bezierCurveTo(413.667, 154.333, 477.333, 217.667, 541, 281);
+          context.bezierCurveTo(477.333, 344.667, 413.667, 408.333, 350, 472);
+          context.bezierCurveTo(338, 460, 326, 448, 314, 436);
+          context.bezierCurveTo(365.333, 384.333, 416.667, 332.667, 468, 281);
+          context.bezierCurveTo(416.667, 230, 365.333, 179, 314, 128);
+          context.bezierCurveTo(326, 115.667, 338, 103.333, 350, 91);
+          context.closePath();
+          context.fill();
+        }
+      }
+
+      drawLogos();
+
+      // The color picker updates the logo color on the root element.
+      new MutationObserver(drawLogos).observe(document.documentElement, {
+        attributes: true,
+        attributeFilter: ["style"]
+      });
+    });
+  </script>
 </head>
 <body>
   <header class="site-header">
     <a class="brand" href="index.html" aria-label="AnyDesk home">
-      <svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 554 554" aria-hidden="true">
-  <path fill="currentColor" d="M 208,91 C 271.333,154.333 334.667,217.667 398,281 C 334.667,344.667 271.333,408.333 208,472 C 144.333,408.333 80.667,344.667 17,281 C 80.667,217.667 144.333,154.333 208,91 Z"/>
-  <path fill="currentColor" d="M 350,91 C 413.667,154.333 477.333,217.667 541,281 C 477.333,344.667 413.667,408.333 350,472 C 338,460 326,448 314,436 C 365.333,384.333 416.667,332.667 468,281 C 416.667,230 365.333,179 314,128 C 326,115.667 338,103.333 350,91 Z"/>
-</svg>
+      <canvas class="brand-mark" width="554" height="554" aria-hidden="true" style="object-fit: contain;"></canvas>
       <span>AnyDesk</span>
     </a>
     <nav class="main-nav" aria-label="Main navigation">
@@ -116,10 +152,7 @@
 
   <footer class="site-footer">
     <a class="brand footer-brand" href="index.html" aria-label="AnyDesk home">
-      <svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 554 554" aria-hidden="true">
-  <path fill="currentColor" d="M 208,91 C 271.333,154.333 334.667,217.667 398,281 C 334.667,344.667 271.333,408.333 208,472 C 144.333,408.333 80.667,344.667 17,281 C 80.667,217.667 144.333,154.333 208,91 Z"/>
-  <path fill="currentColor" d="M 350,91 C 413.667,154.333 477.333,217.667 541,281 C 477.333,344.667 413.667,408.333 350,472 C 338,460 326,448 314,436 C 365.333,384.333 416.667,332.667 468,281 C 416.667,230 365.333,179 314,128 C 326,115.667 338,103.333 350,91 Z"/>
-</svg>
+      <canvas class="brand-mark" width="554" height="554" aria-hidden="true" style="object-fit: contain;"></canvas>
       <span>AnyDesk</span>
     </a>
     <span>Remote access, made yours.</span>

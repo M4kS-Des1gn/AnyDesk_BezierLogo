@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <title>AnyDesk logo</title>
+
+    <script>
+        window.onload = function() {
+
+            var canvas = document.getElementById("canvas");
+            var context = canvas.getContext("2d");
+
+            context.beginPath();
+
+            context.moveTo(320, 50);
+
+            context.bezierCurveTo(320, 50, 520, 250, 520, 250);
+            context.bezierCurveTo(520, 250, 320, 450, 320, 450);
+            context.bezierCurveTo(320, 450, 120, 250, 120, 250);
+            context.bezierCurveTo(120, 250, 320, 50, 320, 50);
+
+            context.fillStyle = "#EF3835";
+            context.fill();
+
+            context.lineWidth = 1;
+            context.strokeStyle = "#EF3835";
+            context.stroke();
+
+            context.beginPath();
+
+            context.moveTo(465, 50);
+
+            context.bezierCurveTo(465, 50, 665, 250, 665, 250);
+            context.bezierCurveTo(665, 250, 465, 450, 465, 450);
+            context.bezierCurveTo(465, 450, 425, 410, 425, 410);
+            context.bezierCurveTo(425, 410, 585, 250, 585, 250);
+            context.bezierCurveTo(585, 250, 425, 90, 425, 90);
+            context.bezierCurveTo(425, 90, 465, 50, 465, 50);
+
+            context.fillStyle = "#EF3835";
+            context.fill();
+
+            context.lineWidth = 1;
+            context.strokeStyle = "#EF3835";
+            context.stroke();
+        }
+    </script>
+</head>
+<body>
+
+    <canvas id="canvas" width="800" height="500"></canvas>
+
+</body>
+</html>
