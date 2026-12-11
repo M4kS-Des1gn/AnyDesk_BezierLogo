@@ -103,6 +103,14 @@ h1, h2, h3, p { margin-top: 0; }
 .feature-icon { width: 35px; height: 35px; margin-bottom: 27px; display: grid; place-items: center; border-radius: 9px; background: color-mix(in srgb, var(--brand) 13%, transparent); color: var(--brand); font-size: 19px; }
 .feature-card h3 { margin-bottom: 9px; font-family: "Manrope", sans-serif; font-size: 16px; }.feature-card p { margin-bottom: 20px; color: #999aa0; font-size: 11px; line-height: 1.7; }
 .feature-count { color: #707177; font-size: 8px; font-weight: 700; letter-spacing: 1.4px; }.feature-link { color: var(--brand); font-size: 10px; font-weight: 700; }
+.use-cases { padding-block: 82px 96px; border-top: 1px solid var(--line); background: linear-gradient(180deg, rgba(255,255,255,.018), transparent); }
+.use-cases .section-heading { margin-bottom: 30px; }
+.use-case-grid { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.use-case-grid article { min-height: 170px; padding: 27px 29px; border-right: 1px solid var(--line); }
+.use-case-grid article:last-child { border-right: 0; }
+.use-case-grid article > span { color: var(--brand); font-size: 9px; font-weight: 700; letter-spacing: 1.4px; }
+.use-case-grid h3 { margin: 29px 0 9px; font-family: "Manrope", sans-serif; font-size: 17px; }
+.use-case-grid p { max-width: 260px; margin: 0; color: #999aa0; font-size: 11px; line-height: 1.7; }
 .site-footer { min-height: 86px; padding: 20px max(32px, calc((100vw - 1120px) / 2)); display: flex; align-items: center; justify-content: space-between; gap: 20px; border-top: 1px solid var(--line); color: #85868c; font-size: 10px; }
 .footer-brand { color: var(--text); font-size: 16px; }.footer-brand .brand-mark { width: 24px; height: 22px; }.site-footer > a:not(.brand) { color: #c6c6ca; }.site-footer small { color: #65666b; font-size: 9px; }
 
@@ -151,6 +159,7 @@ h1, h2, h3, p { margin-top: 0; }
   .hero-visual { min-height: 330px; margin-top: -1px; transform: scale(.85); transform-origin: center top; }.laptop-card { top: 50px; }.phone-card { top: 117px; }.floating-badge { bottom: 3px; right: 0; }.visual-brand { top: 1px; }
   .strip-inner { justify-content: flex-start; gap: 21px; }.strip-brand { flex-basis: 100%; }.connect-input { min-width: 0; padding-left: 0; border-left: 0; }.connect-input strong { font-size: 17px; }.copy-button { margin-left: 4px; }.button-light { order: 0; margin-left: auto; padding-inline: 12px; gap: 7px; font-size: 10px; }
   .features { padding-block: 65px; }.section-heading h2 { font-size: 28px; }.feature-grid { grid-template-columns: 1fr; gap: 10px; }.feature-card { min-height: 0; padding: 20px; }.feature-icon { margin-bottom: 17px; }.feature-card p { margin-bottom: 13px; }
+  .use-cases { padding-block: 58px 62px; }.use-case-grid { grid-template-columns: 1fr; }.use-case-grid article { min-height: 0; padding: 20px 24px; border-right: 0; border-bottom: 1px solid var(--line); }.use-case-grid article:last-child { border-bottom: 0; }.use-case-grid h3 { margin-top: 16px; }
   .site-footer { padding: 22px 20px; flex-wrap: wrap; }.site-footer > span { display: none; }.site-footer small { margin-left: auto; }
   .custom-intro { padding-block: 34px 20px; display: flex; flex-direction: column; align-items: stretch; gap: 0; }.back-link { margin-bottom: 28px; }.custom-intro .hero-description { max-width: none; }.custom-hero-art { min-height: 270px; margin-top: -2px; transform: scale(.84); transform-origin: center top; }
   .customizer-section { padding-block: 52px; }.customizer-layout { display: flex; flex-direction: column; gap: 34px; }.customizer-copy { padding-top: 0; }.customizer-copy h2 { font-size: 34px; }.customizer-copy > p:not(.eyebrow) { max-width: none; }.steps { margin-top: 25px; display: grid; grid-template-columns: 1fr; }

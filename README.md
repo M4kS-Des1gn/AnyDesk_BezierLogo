@@ -20,6 +20,10 @@ For consistent browser storage and clipboard behavior, serve the project using a
 
 Google Fonts supplies DM Sans and Manrope, so an internet connection is needed to load those fonts. The site uses fallback fonts when they are unavailable.
 
+## Credits
+
+Created by Maks Rakuša.
+
 ## Project structure
 
 ```text
